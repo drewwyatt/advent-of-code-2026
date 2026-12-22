@@ -1,0 +1,20 @@
+{
+  "name": "advent-of-code-2026",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "days/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@tsconfig/bun": "^1.0.12",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}

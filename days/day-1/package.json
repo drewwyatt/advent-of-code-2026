@@ -1,0 +1,11 @@
+{
+  "name": "@days/day-1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@aoc/errors": "workspace:*"
+  }
+}

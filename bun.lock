@@ -12,20 +12,34 @@
         "typescript": "^7",
       },
     },
-    "days/day-1": {
-      "name": "@days/day-1",
+    "packages/cli": {
+      "name": "@aoc/cli",
       "dependencies": {
-        "@aoc/errors": "workspace:*",
+        "@aoc/solutions": "workspace:*",
       },
     },
     "packages/errors": {
       "name": "@aoc/errors",
     },
+    "packages/input": {
+      "name": "@aoc/input",
+    },
+    "packages/solutions": {
+      "name": "@aoc/solutions",
+      "dependencies": {
+        "@aoc/errors": "workspace:*",
+        "@aoc/input": "workspace:*",
+      },
+    },
   },
   "packages": {
+    "@aoc/cli": ["@aoc/cli@workspace:packages/cli"],
+
     "@aoc/errors": ["@aoc/errors@workspace:packages/errors"],
 
-    "@days/day-1": ["@days/day-1@workspace:days/day-1"],
+    "@aoc/input": ["@aoc/input@workspace:packages/input"],
+
+    "@aoc/solutions": ["@aoc/solutions@workspace:packages/solutions"],
 
     "@tsconfig/bun": ["@tsconfig/bun@1.0.12", "", {}, "sha512-/7sosWfGyWpPtJGwQtTcq8piOWZF8Xjy57lx//8MGBdn5a03Q6qcDTcZ9Zo3Qv3Ui764mp1HZiMlL+RYU6WarA=="],
 

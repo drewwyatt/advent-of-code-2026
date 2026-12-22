@@ -1,0 +1,8 @@
+{
+  "name": "@aoc/cli",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@aoc/solutions": "workspace:*"
+  }
+}

@@ -1,6 +1,8 @@
 import { TooFewIdsError } from './errors.ts'
 
-export const part1 = (input: number[]): [number, number, number] => {
+export const threeMostCommonIds = (
+  input: number[],
+): [number, number, number] => {
   const ocurrences = input.reduce(
     (acc, next) => {
       acc[next] ??= 0

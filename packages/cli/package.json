@@ -2,7 +2,11 @@
   "name": "@aoc/cli",
   "private": true,
   "type": "module",
+  "scripts": {
+    "solve": "bun main.ts"
+  },
   "dependencies": {
+    "@aoc/input": "workspace:*",
     "@aoc/solutions": "workspace:*"
   }
 }

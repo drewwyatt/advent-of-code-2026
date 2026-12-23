@@ -1,2 +1,2 @@
-export const getInputURL = (path: string | URL = './INPUT'): URL =>
-  new URL(path, import.meta.url)
+export const readInputForDay = async (path: URL): Promise<string> =>
+  Bun.file(path).text()

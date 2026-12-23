@@ -15,6 +15,7 @@
     "packages/cli": {
       "name": "@aoc/cli",
       "dependencies": {
+        "@aoc/input": "workspace:*",
         "@aoc/solutions": "workspace:*",
       },
     },

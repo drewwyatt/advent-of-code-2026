@@ -29,7 +29,11 @@
       "dependencies": {
         "@aoc/errors": "workspace:*",
         "@aoc/input": "workspace:*",
+        "@aoc/types": "workspace:*",
       },
+    },
+    "packages/types": {
+      "name": "@aoc/types",
     },
   },
   "packages": {
@@ -40,6 +44,8 @@
     "@aoc/input": ["@aoc/input@workspace:packages/input"],
 
     "@aoc/solutions": ["@aoc/solutions@workspace:packages/solutions"],
+
+    "@aoc/types": ["@aoc/types@workspace:packages/types"],
 
     "@tsconfig/bun": ["@tsconfig/bun@1.0.12", "", {}, "sha512-/7sosWfGyWpPtJGwQtTcq8piOWZF8Xjy57lx//8MGBdn5a03Q6qcDTcZ9Zo3Qv3Ui764mp1HZiMlL+RYU6WarA=="],
 

@@ -1,10 +1,10 @@
 {
   "name": "advent-of-code-2026",
-  "type": "module",
   "private": true,
   "workspaces": [
     "packages/*"
   ],
+  "type": "module",
   "scripts": {
     "test": "bun test",
     "typecheck": "bun check"

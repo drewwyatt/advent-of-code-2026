@@ -1,8 +1,9 @@
 {
   "name": "@aoc/input",
-  "type": "module",
   "private": "true",
+  "type": "module",
   "exports": {
-    ".": "./main.ts"
+    "./formatters": "./formatters.ts",
+    "./fs": "./fs.ts"
   }
 }

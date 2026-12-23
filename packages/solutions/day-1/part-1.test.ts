@@ -1,4 +1,5 @@
 import { expect, test } from 'bun:test'
+
 import { threeMostCommonIds } from './part-1.ts'
 
 const TEST_INPUT = [

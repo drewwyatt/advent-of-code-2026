@@ -1,12 +1,13 @@
 {
   "name": "@aoc/solutions",
-  "type": "module",
   "private": true,
+  "type": "module",
   "exports": {
     "./day/*": "./day-*/main.ts"
   },
   "dependencies": {
     "@aoc/errors": "workspace:*",
-    "@aoc/input": "workspace:*"
+    "@aoc/input": "workspace:*",
+    "@aoc/types": "workspace:*"
   }
 }

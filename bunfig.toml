@@ -1,4 +1,7 @@
 [fmt]
+arrowParens = "avoid"
 semi = false
 singleQuote = true
+sortImports = true
+sortPackageJson = true
 trailingComma = "all"

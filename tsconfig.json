@@ -1,6 +1,4 @@
 {
   "extends": "@tsconfig/bun/tsconfig.json",
-  "include": [
-    "packages/**/*.ts"
-  ]
+  "include": ["packages/**/*.ts"]
 }

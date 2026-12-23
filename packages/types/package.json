@@ -1,0 +1,8 @@
+{
+  "name": "@aoc/types",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./main.ts"
+  }
+}

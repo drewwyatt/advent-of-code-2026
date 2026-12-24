@@ -5,3 +5,7 @@ singleQuote = true
 sortImports = true
 sortPackageJson = true
 trailingComma = "all"
+
+# Hide the "$ <command>" echo Bun prints before each package.json script
+[run]
+silent = true

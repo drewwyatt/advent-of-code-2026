@@ -6,7 +6,7 @@
   ],
   "type": "module",
   "scripts": {
-    "solve": "bun run --cwd packages/cli solve",
+    "solve": "bun run --silent --cwd packages/cli solve",
     "test": "bun test",
     "typecheck": "bun check"
   },

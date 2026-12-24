@@ -1,13 +1,43 @@
+import { parseArgs } from 'node:util'
+
 import { readInputForDay } from '@aoc/input/fs'
-import day1 from '@aoc/solutions/day/1'
+import { assertModuleIsWellFormed } from '@aoc/types'
+import { intro, outro, taskLog } from '@clack/prompts'
 
-export const main = async () => {
-  console.log('Reading input for day 1...')
-  const input = await readInputForDay(day1.inputPath)
+intro('Advent of Code 2026')
 
-  console.log('running part 1...')
-  const result = day1.part1(input)
-  console.log('answer:', result)
+const { values, positionals } = parseArgs({
+  args: Bun.argv.slice(2),
+  allowPositionals: true,
+  options: {
+    day: { type: 'string', short: 'd' },
+    part: { type: 'string', short: 'p' },
+  },
+})
+
+const day = values.day ?? positionals[0]
+const part = values.part
+const answers: string[] = []
+
+const log = taskLog({ title: `Solving day ${day}`, retainLog: true })
+
+log.message('Reading module...')
+const { default: solution } = await import(`@aoc/solutions/day/${day}`)
+
+assertModuleIsWellFormed(solution)
+
+log.message('Parsing input...')
+const input = await readInputForDay(solution.inputPath)
+
+if (part === '1' || !part) {
+  log.message('Running part 1...')
+  answers.push(`part 1: ${await solution.part1(input)}`)
 }
 
-main()
+if (part === '2' || !part) {
+  log.message('Running part 2...')
+  answers.push(`part 2: ${await solution.part2(input)}`)
+}
+
+log.success('Done')
+outro(answers.join('\n'))
